@@ -11,8 +11,8 @@ In addition, a trip limit can be set for each of the sensors when configured. Re
 
 It is unfortunate that Homekit does not provide for a generic sensor which would display value and status easily. The use of `Occupancy Sensors` allowed this information to be exposed in Homekit but viewing the current value requires a couple of additional steps as shown in the following series of screen shots.
 
-![iOS16 Screenshots](https://github.com/DMBlakeley/homebridge-weatherflow-tempest/blob/master/screenshots/occupancy.gif)
+![iOS16 Screenshots](https://github.com/DMBlakeley/homebridge-weatherflow-tempest/blob/main/screenshots/occupancy.gif)
 
 Similarly, battery level also needs a couple of additional steps to view as shown in the following series of screen shots.
 
-![iOS16 Screenshots](https://github.com/DMBlakeley/homebridge-weatherflow-tempest/blob/master/screenshots/battery.gif)
+![iOS16 Screenshots](https://github.com/DMBlakeley/homebridge-weatherflow-tempest/blob/main/screenshots/battery.gif)
